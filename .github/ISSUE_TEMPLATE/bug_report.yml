@@ -1,0 +1,39 @@
+name: Bug report
+description: Something isn't working the way it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. If a site suddenly stopped working, first try **Settings → Download engine → Update**: sites change often and yt-dlp usually catches up within days.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did Snag do instead? Include the error message if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Paste a link from …
+        2. Choose MP4 · 1080p
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Which site?
+      description: The site name is enough. Don't share links to private or personal videos.
+      placeholder: YouTube
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Shown under Settings → Download engine.
+      placeholder: Snag 0.1.0 · yt-dlp 2026.12.12 · Windows 11
+    validations:
+      required: true
